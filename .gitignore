@@ -1,6 +1,18 @@
 .env
 env/
+venv/
 in/
 out/
+output/
 __pycache__
 *.code-workspace
+
+# DeepSeek-OCR cloned repository
+deepseek-ocr/
+
+# Downloaded images
+example_image.jpeg
+*.jpeg
+*.jpg
+*.png
+*.pdf
